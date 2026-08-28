@@ -7,6 +7,7 @@ public class Habitacion {
     private double tarifa;
     private String foto;
 
+    //getter
     public int getNoHabitacion() {
         return noHabitacion;
     }
@@ -18,11 +19,12 @@ public class Habitacion {
     public String getFoto() {
         return foto;
     }
-
+   
+    //set
     public void setNoHabitacion(int noHabitacion) {
         this.noHabitacion = noHabitacion;
     }
-
+ 
     public void setTarifa(double tarifa) {
         this.tarifa = tarifa;
     }
